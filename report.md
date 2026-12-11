@@ -1,0 +1,37 @@
+Daily Intel Brief, Sat 12 Dec 2026 SGT
+
+Oil fell to a four-month low on peace odds in Washington and Jerusalem while Asia and bitcoin kept bleeding on AI, quantum and Fed-hike fears. The two tracks pull in opposite directions for liquidity: cheaper energy eases inflation, but a hawkish Fed and a 161.70 yen keep dollars tight into a thin weekend.
+
+## Top 5 headlines
+
+**Oil fell about 6% on Friday, with WTI near $77 at the US close, its lowest in roughly four months, after the US House voted 213 to 208 to halt the Iran war without congressional approval and Gadi Eisenkot unseated Netanyahu as Israel's prime minister.** The House measure is non-binding and has not passed the Senate, and Eisenkot leads a fragile minority government, so Phillip Nova describes the market as pricing the possibility of peace, not peace itself. Brent figures conflict between outlets, from about $85 to $89 depending on timing, and Hormuz flows are unchanged, so a lower energy premium is the lever for inflation expectations but not yet a fact on the water. — [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html), [CNBC](https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html)
+
+**US stocks bounced modestly on Friday after Thursday's 3% rout: the S&P 500 rose 0.28% to 7,066.17, the Nasdaq 1.09% to 23,587.96 and the Dow fell 0.31% to 48,993.88, leaving the week down about 3.2%, 2.5% and 3.5%.** Chip stocks rebounded about 4.2% and the VIX fell to 23.25, but the 10-year yield sat at 4.883% as traders worried the Fed keeps hiking after this week's quarter-point move. Per Yahoo Finance's ticker, the Dow giving back Thursday's low is the tell that the rate path, not just AI financing, is driving the tape. — [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html)
+
+**Bitcoin held near $46,900 and is on course for a record tenth straight weekly decline if Sunday closes below $46,492, which would break the nine-week run of May 2022.** CoinDesk ties the slide to quantum-cryptography fears after an NSA advisory and AI-model disclosures, plus the AI-financing selloff, with bitcoin down about 46% over nine weeks and a 22% drop last week. The 5 December low of $40,994 is the level to watch if the Sunday close fails. — [CoinDesk](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto)
+
+**Asia sold off hard in Friday's session: the Kospi fell about 4.4% to near 5,114 and tripped a sidecar, the Nikkei lost about 3.1% to near 57,950 and the Hang Seng and Shanghai each fell about 1%.** SK Hynix dropped more than 7% and Samsung about 5%, while USD/JPY held near 161.70 despite warnings from Japan's finance minister. Closes were reported from live-session figures by investingLive and other outlets differ slightly, and Goldman expects the Bank of Japan to hike to 1.5% at its 18 December meeting, which keeps yen carry in focus. — [investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/)
+
+**Iran's Persian Gulf Strait Authority said ships that call at Israeli ports will be barred from Hormuz for 24 months from 1 January 2027, on top of the existing ban on Israel-linked vessels.** The authority gave no enforcement detail, and Iran's Guards navy separately claimed two tankers hit mines, which could not be verified. With the US blockade of Iranian ports still in place and Qatar blaming Iran for an LNG tanker attack earlier this week, 1 January is the date when shipping insurers and liner schedules must reprice. — [The Defense Post](https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/)
+
+## Markets and Crypto
+
+**Bitcoin miners face record-low hashprice of about $21 per petahash per day, roughly 63% below the 2022 bear-market low, according to Glassnode data cited by The Block.** Difficulty is expected to fall about 7.25% on Saturday per CoinWarz, which would give miners some relief. Miners who cannot cover power costs sell reserves, a feedback loop that adds supply into weak demand. — [The Block](https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729)
+
+**A Washington state judge ruled that Coinbase's staking service is not a security, ending a roughly 3.5-year case and wiping a $4 million fine request.** The decision is a state-level win that follows federal retreat on staking, and Kentucky, Vermont and South Carolina have already dropped or settled. The department's appeal decision is the thing to watch. — [The Block](https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684)
+
+**Ledger confirmed a flaw in older Bitcoin app versions and urged affected Taproot users to move funds.** It adds an operational-security headline to a market already nervous about key cryptography. So far I opened only The Block's summary, so scope of losses is unconfirmed. — [The Block](https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711)
+
+## Institutions and Research
+
+**TD Cowen cut its end-2027 bitcoin target 34.6% to $104,038 and its ether target to $2,579, and lowered treasury-company targets including Strategy to $180 from $260.** The note says the quantum scare materially changed its starting point and expects protocol consensus in 2027 with migration in 2028. Treasury names such as Nakamoto may need to sell bitcoin to fund operations, which is a supply risk. — [The Block](https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733)
+
+**Goldman Sachs dropped its planned Bitcoin Premium Income ETF after acquiring NEOS.** A bank walking away from a bitcoin options-income product during a ten-week slide shows institutional product appetite cooling. — [The Block](https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762)
+
+**Fed Governor Waller said tokenized assets and DeFi still depend on trust in laws, technology and counterparties, and called a US CBDC a solution searching for a problem.** He spoke at an Atlantic Council forum and did not address rates in the reported remarks. The stance is friendly to private tokenization over a state coin. — [The Block](https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916)
+
+Next 48h: Saturday bitcoin mining difficulty adjustment of about minus 7.25% (CoinWarz); Sunday's weekly close against $46,492; equities closed all weekend; BoE and ECB decide 17 December and the Bank of Japan 18 December.
+
+Content angle
+Markets can price peace and tightening on the same day, which is why oil sank while stocks and bitcoin did not rally. When ten straight red weeks make the chart feel like a verdict, journalling the thesis separately from the price keeps conviction from becoming noise.
+"Oil fell 6% on peace odds. Bitcoin didn't care. Markets don't reward good news, they reward good news that fixes the problem they're actually pricing. Right now that problem is liquidity, not geopolitics."
